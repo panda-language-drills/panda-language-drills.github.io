@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "Panda German",
+  "short_name": "Panda German",
+  "description": "German practice for your lessons. Works offline; your answers stay on this phone.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#EFF0F8",
+  "theme_color": "#416F9F",
+  "icons": [
+    {
+      "src": "icons/panda-german-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/panda-german-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/panda-german-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
