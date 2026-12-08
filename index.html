@@ -1,51 +1,18 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <meta name="theme-color" content="#416F9F">
+
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="robots" content="noindex" />
-    <title>Panda German – test page</title>
-    <style>
-      body {
-        font-family: system-ui, sans-serif;
-        max-width: 30rem;
-        margin: 0 auto;
-        padding: 1.5rem 1rem;
-        line-height: 1.5;
-        color: #1d2433;
-        background: #f7f6f2;
-      }
-      h1 {
-        font-size: 1.6rem;
-        margin: 0 0 0.5rem;
-      }
-      .ok {
-        background: #e3f2e6;
-        border: 1px solid #9fcca8;
-        border-radius: 0.5rem;
-        padding: 0.75rem 1rem;
-        font-size: 1.15rem;
-      }
-      .host {
-        font-family: ui-monospace, monospace;
-        word-break: break-all;
-      }
-      small {
-        color: #5b6270;
-      }
-    </style>
+    <title>Panda German</title>
+    <script type="module" crossorigin src="./assets/index-B3LCtyPM.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-fYJg2m4z.css">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" type="image/png" href="icons/panda-german-192.png">
+    <link rel="apple-touch-icon" href="icons/panda-german-180.png">
   </head>
   <body>
-    <!-- Plan task A1: a one-file test page. The two students open it on mobile data in Türkiye, once from each free
-         host, before anything is built there. No names, no tracking, nothing loaded from anywhere else. -->
-    <h1>Panda German</h1>
-    <p class="ok">✓ This link works on your phone.</p>
-    <p>This is only a test page. Please tell your teacher that it opened, and which address it was:</p>
-    <p class="host" id="host">(address)</p>
-    <p>Umlauts look right: ä ö ü ß – Ä Ö Ü</p>
-    <p><small>Nothing is saved and nothing is sent. You can close this page now.</small></p>
-    <script>
-      document.getElementById('host').textContent = location.hostname || location.href;
-    </script>
+    <div id="app"></div>
   </body>
 </html>
