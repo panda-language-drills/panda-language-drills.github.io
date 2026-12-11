@@ -1,6 +1,6 @@
-// Panda German offline copy, build 71188dd. Generated; do not edit.
-const CACHE = "du-71188dd";
-const FILES = ["./","assets/Inter-C2S99t-D.woff2","assets/P001-BDrEAoIa.mp3","assets/P002-Dj9Z1Lc4.mp3","assets/P003-oPbszPvM.mp3","assets/P004--eaK9qdL.mp3","assets/P005-B0AnMzXE.mp3","assets/P006-EBEnOjFh.mp3","assets/P007-By5cRWfo.mp3","assets/P008-B6udu1iL.mp3","assets/index-DmwhqFKn.js","assets/index-ul0aNJXs.css","assets/item-bamboo-Wt3ygtpL.webp","assets/panda-cheering-saTSwJ3Y.webp","assets/panda-comfort-Dtiqb9Um.webp","assets/panda-eating-x1-Og8Jb.webp","assets/panda-happy-hello-DZZRgY_q.webp","assets/panda-sleeping-CW9fkba5.webp","assets/panda-waking-up-IOLrikRC.webp","icons/panda-german-180.png","icons/panda-german-192.png","icons/panda-german-512.png","icons/panda-german-maskable-512.png","manifest.webmanifest"];
+// Panda German offline copy, build 787c542. Generated; do not edit.
+const CACHE = "du-787c542";
+const FILES = ["./","assets/Inter-C2S99t-D.woff2","assets/P001-BDrEAoIa.mp3","assets/P002-Dj9Z1Lc4.mp3","assets/P003-oPbszPvM.mp3","assets/P004--eaK9qdL.mp3","assets/P005-B0AnMzXE.mp3","assets/P006-EBEnOjFh.mp3","assets/P007-By5cRWfo.mp3","assets/P008-B6udu1iL.mp3","assets/index-1l6j_jFW.css","assets/index-Pv-_6rK_.js","assets/item-bamboo-Wt3ygtpL.webp","assets/panda-cheering-saTSwJ3Y.webp","assets/panda-comfort-Dtiqb9Um.webp","assets/panda-eating-x1-Og8Jb.webp","assets/panda-happy-hello-DZZRgY_q.webp","assets/panda-sleeping-CW9fkba5.webp","assets/panda-waking-up-IOLrikRC.webp","icons/panda-german-180.png","icons/panda-german-192.png","icons/panda-german-512.png","icons/panda-german-maskable-512.png","manifest.webmanifest"];
 const scope = () => self.registration.scope;
 const abs = (f) => new URL(f, scope()).href;
 function parseRange(header, size) {
