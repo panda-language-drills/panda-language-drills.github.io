@@ -6,8 +6,23 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Panda German</title>
-    <script type="module" crossorigin src="./assets/index-BMcmNz4Q.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Du0wSbJN.css">
+    <!-- Light or dark and the colour scheme chosen on More, set before anything is painted (src/ui/theme.ts and scheme.ts hold the same keys, ids and colours). -->
+    <script>
+      (function () {
+        try {
+          var look = localStorage.getItem('panda-german-colours');
+          if (look === 'light' || look === 'dark') document.documentElement.setAttribute('data-theme', look);
+          var bar = { 'graphite': '#485258', 'indian-summer': '#8A6910', 'harvest-moon': '#80652F', 'spring-garden': '#376AC1', 'blue-horizon': '#246DA8' };
+          var id = localStorage.getItem('panda-german-scheme');
+          if (!Object.prototype.hasOwnProperty.call(bar, id)) return;
+          document.documentElement.setAttribute('data-scheme', id);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', bar[id]);
+        } catch (e) { /* storage blocked: the default colours */ }
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-CVQUqT4s.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CxjP5Gon.css">
     <link rel="manifest" href="manifest.webmanifest">
     <link rel="icon" type="image/png" href="icons/panda-german-192.png">
     <link rel="apple-touch-icon" href="icons/panda-german-180.png">
