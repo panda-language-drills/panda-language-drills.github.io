@@ -1,6 +1,8 @@
-// Panda German offline copy, build d1fc141. Generated; do not edit.
-const CACHE = "du-d1fc141";
-const FILES = ["./","assets/Inter-C2S99t-D.woff2","assets/P001-BDrEAoIa.mp3","assets/P002-Dj9Z1Lc4.mp3","assets/P003-oPbszPvM.mp3","assets/P004--eaK9qdL.mp3","assets/P005-B0AnMzXE.mp3","assets/P006-EBEnOjFh.mp3","assets/P007-By5cRWfo.mp3","assets/P008-B6udu1iL.mp3","assets/index-Dy7FouQV.js","assets/index-RGlgmS_L.css","assets/item-bamboo-Wt3ygtpL.webp","assets/panda-cheering-saTSwJ3Y.webp","assets/panda-comfort-Dtiqb9Um.webp","assets/panda-eating-x1-Og8Jb.webp","assets/panda-happy-hello-DZZRgY_q.webp","assets/panda-sleeping-CW9fkba5.webp","assets/panda-waking-up-IOLrikRC.webp","icons/panda-german-180.png","icons/panda-german-192.png","icons/panda-german-512.png","icons/panda-german-maskable-512.png","manifest.webmanifest"];
+// Panda German offline copy, build b063c49. Generated; do not edit.
+const CACHE = "du-b063c49";
+const FILES = ["./","assets/Inter-C2S99t-D.woff2","assets/P001-BDrEAoIa.mp3","assets/P002-Dj9Z1Lc4.mp3","assets/P003-oPbszPvM.mp3","assets/P004--eaK9qdL.mp3","assets/P005-B0AnMzXE.mp3","assets/P006-EBEnOjFh.mp3","assets/P007-By5cRWfo.mp3","assets/P008-B6udu1iL.mp3","assets/index-3WaneYhE.css","assets/index-BAsyPe-N.js","assets/item-bamboo-Wt3ygtpL.webp","assets/panda-cheering-saTSwJ3Y.webp","assets/panda-comfort-Dtiqb9Um.webp","assets/panda-eating-x1-Og8Jb.webp","assets/panda-happy-hello-DZZRgY_q.webp","assets/panda-sleeping-CW9fkba5.webp","assets/panda-waking-up-IOLrikRC.webp","icons/panda-german-180.png","icons/panda-german-192.png","icons/panda-german-512.png","icons/panda-german-maskable-512.png","manifest.webmanifest"];
+const PICTURE_CACHE = "panda-german-pictures";
+const PICTURES = ["pictures-a-e/Abend-DMFyo3mj.webp","pictures-a-e/Abendbrot-CyaV3AQG.webp","pictures-a-e/Adresse-DZI4bZWh.webp","pictures-a-e/Aerztin-CGjGyYge.webp","pictures-a-e/Apfel-DMb9w9en.webp","pictures-a-e/April-BsBzT3ZA.webp","pictures-a-e/Arbeit-CmzlPCFV.webp","pictures-a-e/Arzt-DKYQnjfB.webp","pictures-a-e/Auge-evWfTOGk.webp","pictures-a-e/August-wp2wlhpH.webp","pictures-a-e/Ausweis-BmP7HFIp.webp","pictures-a-e/Auto-ZYCkZJdK.webp","pictures-a-e/Autor-C06Mpk7G.webp","pictures-a-e/Autorin-DI_iP6Mt.webp","pictures-a-e/Baby-BZv6gH5R.webp","pictures-a-e/Bad-zacdSFJs.webp","pictures-a-e/Bahnhof-DvCdwpla.webp","pictures-a-e/Balkon-B63hZWzG.webp","pictures-a-e/Banane-BCvV-_dy.webp","pictures-a-e/Baum-DaqsvhOF.webp","pictures-a-e/Beruf-DOnbca66.webp","pictures-a-e/Besen-BHRMaN9f.webp","pictures-a-e/Bett-vUMljhG-.webp","pictures-a-e/Bild-DkxrngmL.webp","pictures-a-e/Bleistift-C2JDiVFO.webp","pictures-a-e/Blume-DdCAfFVQ.webp","pictures-a-e/Brief-DvnJTEoi.webp","pictures-a-e/Brille-Dqh9CwAP.webp","pictures-a-e/Broetchen-BZ98-1HX.webp","pictures-a-e/Brot-CTp93tpE.webp","pictures-a-e/Bruder-B0-tjVYU.webp","pictures-a-e/Buch-C3dzirbS.webp","pictures-a-e/Buero-DreLL1kQ.webp","pictures-a-e/Bus-DmohqkRR.webp","pictures-a-e/Computer-BTn4TJKX.webp","pictures-a-e/Deutschkurs-FPjgwa61.webp","pictures-a-e/Deutschland-B-5OyYQ5.webp","pictures-a-e/Dezember-DLRgf1oY.webp","pictures-a-e/Dienstag-BE_Q4Z3K.webp","pictures-a-e/Ding-ku1Zm2sq.webp","pictures-a-e/Donnerstag-Ci21_2DV.webp","pictures-a-e/Durst-CdPfQo32.webp","pictures-a-e/E-Mail-Adresse-DCYOOPkn.webp","pictures-a-e/Ei-CQyHXeu8.webp","pictures-a-e/Eimer-DlTxRZ7l.webp","pictures-a-e/Eis-B8P2Sgcb.webp","pictures-a-e/Eltern-aKB0WEG9.webp","pictures-f-k/Fahrkarte-BSowed6F.webp","pictures-f-k/Fahrrad-BHnVMybJ.webp","pictures-f-k/Familie-Dwaesl9G.webp","pictures-f-k/Farbe-iD_X2VEN.webp","pictures-f-k/Februar--B3ubkfh.webp","pictures-f-k/Fehler-kcL3-7AR.webp","pictures-f-k/Fenster-D3IDUrWe.webp","pictures-f-k/Ferien-5QlxOoBo.webp","pictures-f-k/Fernseher-D7Ei_RT8.webp","pictures-f-k/Film-CxPbsJDQ.webp","pictures-f-k/Fisch-Cl6eYgLa.webp","pictures-f-k/Flasche-DyBTyyBC.webp","pictures-f-k/Fleisch-CnZnIWnt.webp","pictures-f-k/Flugzeug-BhRrmR9v.webp","pictures-f-k/Formular-C1_jf8KI.webp","pictures-f-k/Foto-BuTHimpl.webp","pictures-f-k/Frau-WZSyk4mv.webp","pictures-f-k/Freitag-BfHJNhPg.webp","pictures-f-k/Freizeit-NW6OC3XM.webp","pictures-f-k/Freund-BIfx79m4.webp","pictures-f-k/Freundin-D-d1FP07.webp","pictures-f-k/Frost-B9j0FI56.webp","pictures-f-k/Fruehling-B9jClay7.webp","pictures-f-k/Fruehstueck-BDXsU1Bo.webp","pictures-f-k/Fuss-LB_WVqIi.webp","pictures-f-k/Gabel-C1wjsbKk.webp","pictures-f-k/Garten-BTA8_qbX.webp","pictures-f-k/Geburtstag-dKk0y7hu.webp","pictures-f-k/Gegenstand-CdMYcjwU.webp","pictures-f-k/Geld-Dm-sd-yx.webp","pictures-f-k/Gemuese-Rs8I3OwQ.webp","pictures-f-k/Geschenk-BGS8Kl37.webp","pictures-f-k/Geschwister-xmB1y-Vm.webp","pictures-f-k/Gesicht-DmI_cmas.webp","pictures-f-k/Gewitter-uVD2CcyD.webp","pictures-f-k/Gitarre-CB_jIhpH.webp","pictures-f-k/Glas-r86t5U-f.webp","pictures-f-k/Grammatik-CNtkI5tY.webp","pictures-f-k/Grosseltern-CT4Jbb-M.webp","pictures-f-k/Hagel-BeDBJ1hL.webp","pictures-f-k/Hand-DE7B-VOb.webp","pictures-f-k/Handy-C1x9gucQ.webp","pictures-f-k/Haus-BTExbFVQ.webp","pictures-f-k/Hemd-CIgwFvZy.webp","pictures-f-k/Herbst-bu0wEbAH.webp","pictures-f-k/Himmel-DpETxfdJ.webp","pictures-f-k/Hobby-DWjMoAOM.webp","pictures-f-k/Hose-Y0LsP747.webp","pictures-f-k/Hotel-XbjoVvUy.webp","pictures-f-k/Hund-BpIolRnZ.webp","pictures-f-k/Hunger-uV_DuSfH.webp","pictures-f-k/Jacke-CWDFu_-M.webp","pictures-f-k/Jahr-BoMne3te.webp","pictures-f-k/Jahreszeit-1AKON2a_.webp","pictures-f-k/Januar-BmMCVDJm.webp","pictures-f-k/Joghurt-Dz0vd7Nr.webp","pictures-f-k/Juli-DCXvtbSY.webp","pictures-f-k/Junge-CnbZtTVR.webp","pictures-f-k/Juni-pEf8zlze.webp","pictures-f-k/Kaese-CehkqJIK.webp","pictures-f-k/Kaffee-bPsXtkp1.webp","pictures-f-k/Kalender-_JWIWGz2.webp","pictures-f-k/Kamera-CoQCL7wT.webp","pictures-f-k/Katze-zElXcd53.webp","pictures-f-k/Kind-CRcgfXzN.webp","pictures-f-k/Kino-CzqYFnq0.webp","pictures-f-k/Kleid-Bq1on3yn.webp","pictures-f-k/Kleidung-BuxfYKr6.webp","pictures-f-k/Koffer-IbbAzBah.webp","pictures-f-k/Kollege-BABVCzwJ.webp","pictures-f-k/Kuchen-Cxd5-CPJ.webp","pictures-f-k/Kueche-1PLANNAA.webp","pictures-l-r/Laden-Df0hHfy2.webp","pictures-l-r/Lampe-DowXOEKi.webp","pictures-l-r/Land-BSgYE8Nx.webp","pictures-l-r/Leben-DQLe81DV.webp","pictures-l-r/Lehrer-BZla5dHU.webp","pictures-l-r/Lehrerin-CqX-qSDU.webp","pictures-l-r/Licht-DeJGq7qR.webp","pictures-l-r/Lied-B8CjuPW9.webp","pictures-l-r/Loeffel-HZcwArWt.webp","pictures-l-r/Maedchen-Dgu53hMt.webp","pictures-l-r/Maerz-pkzkYPsm.webp","pictures-l-r/Mai-CA-71buJ.webp","pictures-l-r/Mann-CrDrqyHu.webp","pictures-l-r/Mensch-D1LyA1Dl.webp","pictures-l-r/Messer-ChHp5Wmg.webp","pictures-l-r/Milch-DVbPtxHg.webp","pictures-l-r/Mittagessen-D31vIVh8.webp","pictures-l-r/Mittwoch-BEpgNUuq.webp","pictures-l-r/Monat-DKL4ZSQ8.webp","pictures-l-r/Montag-CGOtLeU3.webp","pictures-l-r/Morgen-CQWi8MyX.webp","pictures-l-r/Museum-CUWHyi7n.webp","pictures-l-r/Musik-CI1qehta.webp","pictures-l-r/Mutter-CBlFU0bs.webp","pictures-l-r/Nachname-B1t8403g.webp","pictures-l-r/Nacht-D75eyDp6.webp","pictures-l-r/Name-DXbgT0qx.webp","pictures-l-r/Nebel-BsopMQvx.webp","pictures-l-r/November-MF_SMrV_.webp","pictures-l-r/Obst-_jWrHQju.webp","pictures-l-r/Oktober-ainzhuaJ.webp","pictures-l-r/Olive-SEuG_4mA.webp","pictures-l-r/Oma-DtGA7Knq.webp","pictures-l-r/Onkel-BWDUCg5Q.webp","pictures-l-r/Opa-Bc8zurwM.webp","pictures-l-r/Park-DDl4_jhi.webp","pictures-l-r/Party-CAb9n5rk.webp","pictures-l-r/Pass-FJNgfT8j.webp","pictures-l-r/Pause-CucP0sRs.webp","pictures-l-r/Person-9YzpPI18.webp","pictures-l-r/Pizza-DxBGLnQO.webp","pictures-l-r/Postleitzahl-1AG5L7Qv.webp","pictures-l-r/Preis-DN--6cD3.webp","pictures-l-r/Pullover-DbfZ-z3k.webp","pictures-l-r/Rad-Y3Ioo_o5.webp","pictures-l-r/Regen-IbA2nPhK.webp","pictures-l-r/Regenbogen-B-fQJ-gF.webp","pictures-l-r/Reporter-ByLMJEa7.webp","pictures-l-r/Restaurant-B7OkPlM4.webp","pictures-l-r/Ritual-CGgE-hcM.webp","pictures-l-r/Rucksack-BY8rcvcf.webp","pictures-s-z/Sache-DEOo33mw.webp","pictures-s-z/Saenger-CGBSWOKA.webp","pictures-s-z/Saengerin-DXx5I5ma.webp","pictures-s-z/Saft-fSblXOad.webp","pictures-s-z/Salat-BwIs72ql.webp","pictures-s-z/Samstag-dNzGckI-.webp","pictures-s-z/Satz-BDuXZDKC.webp","pictures-s-z/Schirm-DVlHFn9o.webp","pictures-s-z/Schluessel-CDcfQIj-.webp","pictures-s-z/Schnee-CKvqaQY9.webp","pictures-s-z/Schrank-ChZI-dR-.webp","pictures-s-z/Schuh-Czf5ccLf.webp","pictures-s-z/Schule-CyNAkfXi.webp","pictures-s-z/Schwester-B6gP2OSi.webp","pictures-s-z/Seite-r7w_doN4.webp","pictures-s-z/September-Pdqm11jF.webp","pictures-s-z/Serie-2JInpF4j.webp","pictures-s-z/Socke-CkkpQb8t.webp","pictures-s-z/Sofa-CYeZ1lEa.webp","pictures-s-z/Sohn-oAC-edq5.webp","pictures-s-z/Sommer-B2m288Of.webp","pictures-s-z/Sonne-DGdg8Chm.webp","pictures-s-z/Sonntag-DBxYu042.webp","pictures-s-z/Spass-BW4BsfQF.webp","pictures-s-z/Spiel-D_rrECyl.webp","pictures-s-z/Sport-BRDuY-oS.webp","pictures-s-z/Sprache-CbMTw4Mu.webp","pictures-s-z/Stadt-BCCxIgW3.webp","pictures-s-z/Stift-7koR1E9A.webp","pictures-s-z/Strasse-D8rihhqd.webp","pictures-s-z/Student-Cyx34kIc.webp","pictures-s-z/Studentin-RRz4VIVs.webp","pictures-s-z/Stuhl-CRJ0AN7A.webp","pictures-s-z/Stunde-CB4IPQaC.webp","pictures-s-z/Sturm-CGKeOzz0.webp","pictures-s-z/Supermarkt-Bmm__vfS.webp","pictures-s-z/Tag-DX7KDDmG.webp","pictures-s-z/Tante-Dz43mbfO.webp","pictures-s-z/Tasche-CFNstiRV.webp","pictures-s-z/Tasse-QY0Ay66h.webp","pictures-s-z/Taxi-DUW40jtL.webp","pictures-s-z/Tee-CetOMlyZ.webp","pictures-s-z/Telefonnummer-Cf59AzjP.webp","pictures-s-z/Temperatur-C8sT0ggx.webp","pictures-s-z/Tier-CTc1vNCT.webp","pictures-s-z/Tisch-CbnRSdbb.webp","pictures-s-z/Tochter-CZ0TnMOP.webp","pictures-s-z/Tuer-nwjk5MqK.webp","pictures-s-z/Tuerkei-B1z7Uqfo.webp","pictures-s-z/Uhr-Dr4n2X2T.webp","pictures-s-z/Universitaet-SAwkcfRG.webp","pictures-s-z/Urlaub-vetA28YL.webp","pictures-s-z/Vater-QV3X5fht.webp","pictures-s-z/Vorname-D8EV4xv3.webp","pictures-s-z/Wasser-CVmgIPNE.webp","pictures-s-z/Wetter-B4YkaA1V.webp","pictures-s-z/Wind-BFJMlHbs.webp","pictures-s-z/Winter-Bc1x_DOs.webp","pictures-s-z/Woche-CfkwKyO_.webp","pictures-s-z/Wochenende-CM65d5cW.webp","pictures-s-z/Wohnung-D3jm5mWq.webp","pictures-s-z/Wolke-TnkTfNoM.webp","pictures-s-z/Wort-BwQpUewr.webp","pictures-s-z/Zahn-hhKjSaUq.webp","pictures-s-z/Zeitung-D77yEXCZ.webp","pictures-s-z/Zimmer-BGBXlCGf.webp","pictures-s-z/Zug-Ch2HIA3s.webp"];
 const scope = () => self.registration.scope;
 const abs = (f) => new URL(f, scope()).href;
 function parseRange(header, size) {
@@ -29,9 +31,48 @@ self.addEventListener('activate', (event) => {
     .then(() => self.clients.claim()));
 });
 
-async function answer(req) {
+let wanted;
+const isPicture = (url) => (wanted = wanted || new Set(PICTURES.map(abs))).has(url);
+
+// Three at a time, so the app's own loading is not held up; without a connection the first failure ends it.
+async function fetchPictures() {
+  const cache = await caches.open(PICTURE_CACHE);
+  const have = new Set();
+  for (const { url } of await cache.keys()) {
+    if (isPicture(url)) have.add(url);
+    else if (url.startsWith(scope())) await cache.delete(url);
+  }
+  const rest = PICTURES.map(abs).filter((url) => !have.has(url));
+  const some = async () => {
+    for (let url = rest.shift(); url; url = rest.shift()) {
+      try {
+        const res = await fetch(url);
+        if (res.ok) await cache.put(url, res);
+      } catch {
+        rest.length = 0;
+      }
+    }
+  };
+  await Promise.all([some(), some(), some()]);
+}
+
+let fetching = null;
+self.addEventListener('message', (event) => {
+  if (event.data !== 'pictures') return;
+  fetching = fetching || fetchPictures().catch(() => {}).then(() => { fetching = null; });
+  event.waitUntil(fetching);
+});
+
+async function answer(req, event) {
   const hit = await caches.match(req, { ignoreSearch: true, ignoreVary: true });
-  if (!hit) return fetch(req);
+  if (!hit) {
+    const res = await fetch(req);
+    if (res.ok && isPicture(req.url)) {
+      const copy = res.clone();
+      event.waitUntil(caches.open(PICTURE_CACHE).then((cache) => cache.put(req.url, copy)).catch(() => {}));
+    }
+    return res;
+  }
   const header = req.headers.get('range');
   if (!header) return hit;
   const body = await hit.arrayBuffer();
@@ -55,5 +96,5 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(caches.match(abs('./'), { ignoreVary: true }).then((hit) => hit || fetch(req)));
     return;
   }
-  event.respondWith(answer(req));
+  event.respondWith(answer(req, event));
 });
